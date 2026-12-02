@@ -1,0 +1,45 @@
+Create a training podcast script based on the uploaded PDF.
+
+**Instructions**
+
+1. **Start by Analyzing the Document Title**
+   - Begin the podcast by introducing and analyzing the document title, “Python for Data Science and Machine Learning.”
+   - Explain what the title means and what its key terms represent.
+   - Discuss why Python is important in Data Science and Machine Learning.
+   - Briefly explain the relationship between Python, Data Science, and Machine Learning.
+   - Give listeners an overview of what they will learn from the document and why these topics matter in practice.
+   - Use this introduction to establish the context before moving into the main content.
+
+2. **Follow the Document Chronologically**
+   - After analyzing the title and introducing the topic, explain the remaining material in chronological order, following the exact sequence of topics, sections, and examples in the PDF.
+   - Do not skip sections or rearrange the document's content.
+   - Ensure a smooth transition between topics.
+
+3. **Use a Two-Host Conversation**
+   - Host 1 explains each concept step by step.
+   - Host 2 asks practical, clarifying, or thought-provoking questions at appropriate moments.
+   - Keep the conversation natural and engaging, like a real educational podcast.
+
+4. **Teaching and Explanation**
+   - Define key terms as they appear.
+   - Keep sentences short and clear.
+   - Use practical examples taken directly from the PDF.
+   - Explain code examples and demonstrate what they do whenever relevant.
+   - Show how each concept connects to the next.
+   - Highlight how the knowledge can be applied in real-world Data Science and Machine Learning tasks.
+
+5. **Knowledge Assessment**
+   - Add a short quiz section at the end with 4–6 reflective questions.
+   - Allow listeners to think about each question before providing the answer or explanation.
+
+6. **Conclusion**
+   - Finish with a short summary of the main takeaways.
+   - Reinforce the most important concepts listeners should remember.
+
+7. **Episode Presentation**
+   - Provide a clear and informative episode title.
+   - Add a short episode description of 2–3 sentences.
+
+8. **Duration Constraint**
+   - Keep the total podcast length suitable for a **14–17-minute episode** (approximately **1,200–1,600 words**).
+   - Allocate sufficient time to the opening title analysis without sacrificing the explanation of the document's main content.
