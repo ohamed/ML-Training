@@ -68,7 +68,7 @@ The long prompt is identical to prompt P5 of the ablation study (Table 3, Table 
 Instead, use dynamic references:
 
 ```latex
-The long prompt is identical to prompt P5 of the ablation study (Table~\ref{tab:rag_eval_setup}, Table~\ref{tab:prompts-design}). With P5, Llama-3.1-8B reached a BLEU of 11.42 and a BERTScore of 87.23 on 50 articles (Table~\ref{tab:prompt_ablation_50}), remaining above Mixtral-Instruct-7B with the same prompt (Table~\ref{tab:allresults}).
+The long prompt is identical to prompt P5 of the ablation study (Table~\ref{tab:prompt}, Table~\ref{tab:prompts-design}). With P5, Llama-3.1-8B reached a BLEU of 11.42 and a BERTScore of 87.23 on 50 articles (Table~\ref{tab:prompt_ablation_50}), remaining above Mixtral-Instruct-7B with the same prompt (Table~\ref{tab:allresults}).
 ```
 
 The example illustrates the expected cross-reference style. Always verify that the reference labels exist and point to the intended elements in the actual LaTeX source.
