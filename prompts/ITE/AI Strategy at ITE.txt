@@ -1,0 +1,262 @@
+# Task: Prepare an "AI Strategy at ITE" Document
+
+Act as an independent AI strategy consultant with expertise in enterprise AI adoption, research organizations, and technology management.
+
+Prepare a professional document titled **"AI Strategy at ITE"**, intended for the Head of the Institute of Technology and Engineering (ITE), Forschungszentrum Jülich.
+
+## 1. Purpose
+
+The purpose of this document is to provide a concise strategic overview of the potential adoption of AI chatbots at ITE and support the Head of ITE in approving their acquisition and use across different ITE departments.
+
+Explain why AI chatbots are relevant to ITE, how they could support different departments, what benefits they offer, and what organizational and financial considerations should guide their adoption.
+
+The intended outcome is to obtain management approval to acquire team-based AI chatbot subscriptions for professional and research-related use within ITE.
+
+## 2. Source Material
+
+I have uploaded a PowerPoint presentation titled "AI Cost Estimation_ITE.pptx" to project context.
+
+Carefully review the entire presentation before writing.
+
+Use it as the primary source for:
+- AI chatbot applications and use cases.
+- Comparison of available AI providers.
+- Team subscription pricing.
+- Estimated acquisition costs.
+- Data protection considerations.
+
+Transform the presentation into a coherent management-oriented document rather than simply summarizing individual slides.
+
+You may consult official vendor websites to verify current subscription prices, features, and licensing conditions. Clearly distinguish verified information from estimates in the presentation.
+
+## 3. Main Focus: Team-Based AI Chatbot Subscriptions
+
+Focus specifically on acquiring team-based subscriptions rather than individual personal subscriptions.
+
+Prioritize the following solutions.
+
+**A. Standard Team Plans**
+
+Give particular attention to Standard Team subscriptions from:
+
+- Anthropic Claude Team Standard: approximately €20 per user per month (the presentation lists €18/month plus VAT).
+- OpenAI ChatGPT Business Standard: approximately €26 per user per month.
+- Google AI team offering: include the relevant team subscription and pricing from the presentation.
+- Perplexity Team offering: include it if relevant and supported by the presentation.
+
+Explain why team subscriptions are more appropriate for ITE than individual subscriptions, particularly regarding:
+- Shared team workspaces and collaboration.
+- Centralized billing and subscription management.
+- Business data protection.
+- Organizational use across different departments.
+- Access to AI capabilities for research, engineering, programming, and documentation.
+
+**B. Langdock**
+
+Include Langdock as an additional solution.
+
+Use the following pricing information:
+
+- Langdock Team subscription: €31.20 per user per month, plus VAT.
+- Monthly subscription model.
+
+Explain Langdock's potential relevance as an organizational AI platform, particularly its ability to provide access to different AI models through a centralized environment.
+
+Assess its potential advantages for ITE, including centralized administration, model flexibility, and organizational control.
+
+Distinguish Langdock from individual chatbot subscriptions. Do not assume its features or contractual conditions are identical to those of Claude, ChatGPT, or other providers.
+
+Verify relevant details using official Langdock documentation where necessary.
+
+## 4. Objective and Unbiased Comparison
+
+This requirement is particularly important.
+
+Evaluate all compared providers objectively and independently.
+
+- Do not favor Anthropic, OpenAI, Google, Perplexity, or Langdock.
+- Do not assume that one provider is the best solution for every ITE department.
+- Do not recommend a provider simply because it offers a particular model or has a strong market position.
+- Compare solutions based on actual capabilities, pricing, usability, collaboration features, administration, data protection, and suitability for ITE.
+- Identify the strengths, weaknesses, limitations, and potential use cases of each solution.
+- Distinguish between an AI chatbot subscription and a centralized platform that provides access to multiple models.
+- Consider that different departments may have different requirements.
+
+Where evidence is insufficient to establish a clear advantage, state this explicitly.
+
+Present the comparison in a neutral and balanced manner. Recommendations must follow from the evidence and ITE's requirements rather than brand preference.
+
+## 5. Strategic Rationale and Potential Applications
+
+Explain how AI chatbots can support ITE's multidisciplinary research and engineering activities.
+
+Include relevant use cases across different departments and professional functions, such as:
+
+- Scientific research and literature reviews.
+- Summarizing scientific papers and technical documents.
+- Software development and programming assistance.
+- Data analysis and interpretation.
+- Engineering and technical problem-solving.
+- Technical documentation and report preparation.
+- Administrative tasks and internal communication.
+- Knowledge retrieval and information management.
+
+Prioritize examples relevant to ITE.
+
+## 6. Expected Benefits for ITE
+
+Summarize the expected benefits:
+
+- Increased productivity and reduced time spent on routine tasks.
+- Improved support for scientific research and engineering activities.
+- Faster access to information and technical knowledge.
+- Assistance with programming, documentation, and data analysis.
+- Improved collaboration and knowledge sharing.
+- Access to different AI models and capabilities, depending on the selected solution.
+
+Avoid unsupported quantitative claims about productivity improvements.
+
+## 7. Data Protection and Implementation Considerations
+
+Briefly address:
+
+- Business and team subscription data protection policies.
+- Confidentiality and information security.
+- GDPR and applicable institutional requirements.
+- Appropriate use of cloud-based AI services.
+- Internal guidelines and acceptable-use policies.
+- User training and awareness.
+- Licensing administration and budget monitoring.
+
+Emphasize that ITE should select solutions based on its institutional security and procurement requirements.
+
+Do not assume that a paid team subscription automatically satisfies all Forschungszentrum Jülich requirements.
+
+## 8. Recommendation and Proposed Next Steps
+
+Conclude with a clear recommendation for management consideration.
+
+Propose:
+
+1. Approval in principle for acquiring team-based AI chatbot subscriptions.
+2. Selection of suitable providers based on ITE's requirements and an objective evaluation.
+3. Consideration of Standard Team plans and Langdock as a centralized AI platform.
+4. Allocation of licenses to interested employees across relevant ITE departments.
+5. An initial implementation or pilot phase.
+6. Evaluation of user feedback, productivity, practical benefits, and costs.
+7. Review of the results before considering broader deployment.
+
+Clearly state the management approval being requested.
+
+Do not recommend purchasing subscriptions from every provider. The objective is to identify suitable solutions based on organizational needs.
+
+## 9. Document Structure and Financial Appendix
+
+Follow this structure.
+
+**Main document (1.5–2 pages)**
+
+1. Executive Overview
+
+Start the document with a concise executive overview. This must be the first section.
+
+Briefly summarize:
+- The purpose of introducing AI chatbots at ITE.
+- The relevance to ITE's research and engineering activities.
+- The proposed team-based subscription approach.
+- The providers and solutions under consideration.
+- The expected organizational benefits.
+- The main financial implications.
+- The management decision being requested.
+
+The Head of ITE should understand the proposal and its purpose from this section without needing to read the entire document.
+
+2. Strategic Rationale and Potential Applications
+
+3. Available AI Solutions and Objective Comparison
+
+4. Expected Benefits for ITE
+
+5. Financial Overview
+
+Provide a concise summary of the expected subscription costs. Do not include lengthy calculations in the main document.
+
+6. Data Protection and Implementation Considerations
+
+7. Recommendation and Management Decision
+
+**Appendix A – Detailed Financial Calculations**
+
+Place all detailed financial calculations in a separate appendix at the end of the document.
+
+Use the following assumptions:
+
+- Approximately 60–65 potential users across ITE.
+- Monthly subscriptions.
+- Standard Team subscriptions costing approximately €20–30 per user per month.
+- Langdock Team subscriptions costing €31.20 per user per month, excluding VAT.
+
+Include annual cost calculations for both 60 and 65 users.
+
+Compare the following scenarios:
+
+- Standard Team subscription at €20 per user per month.
+- Standard Team subscription at €25 per user per month.
+- Langdock Team subscription at €31.20 per user per month, excluding VAT.
+
+Show:
+- Monthly cost per user.
+- Total monthly cost.
+- Total annual cost.
+- VAT where applicable.
+- Clear assumptions behind each calculation.
+
+Present the results in a compact comparison table.
+
+Clearly identify all calculations as indicative budget estimates, not confirmed procurement quotations.
+
+Do not assume that all employees must receive the same subscription. Mention the possibility of allocating licenses according to departmental needs and actual usage.
+
+## 10. Important Exclusions
+
+Completely exclude OpenRouter from this document.
+
+The OpenRouter topic, including API keys, token-based pricing, API credits, and related cost estimations, has already been addressed separately.
+
+Do not discuss OpenRouter or include its cost calculations.
+
+Keep the document focused on acquiring and adopting team-based AI chatbot subscriptions.
+
+## 11. Writing and Presentation Requirements
+
+- Language: Professional English.
+- Audience: Head of ITE and senior institute management.
+- Tone: Strategic, professional, objective, and persuasive.
+- Style: Concise management-oriented writing, not an academic paper or technical report.
+- Main document length: 1.5–2 pages.
+- The financial appendix should be separate from the main document.
+- Start with an executive overview.
+- Use clear section headings and short paragraphs.
+- Use bullet points and tables selectively.
+- Include a compact pricing comparison table in the main document.
+- Put detailed financial calculations exclusively in Appendix A.
+- Avoid unnecessary technical terminology.
+- Focus on organizational value, practical applications, financial feasibility, and decision-making.
+
+## 12. Final Deliverable
+
+Produce a polished, management-ready document titled:
+
+**AI Strategy at ITE**
+
+The document must have:
+- A main section of approximately 1.5–2 pages.
+- A separate Appendix A containing detailed financial calculations.
+
+It should be suitable for sharing directly with the Head of ITE.
+
+The central message should be that adopting team-based AI chatbot subscriptions represents a practical opportunity to introduce AI capabilities across ITE, support research and engineering activities, and improve employee productivity through centrally managed organizational solutions.
+
+Maintain an independent and evidence-based perspective throughout.
+
+End the main document with a specific and actionable request for management approval.
