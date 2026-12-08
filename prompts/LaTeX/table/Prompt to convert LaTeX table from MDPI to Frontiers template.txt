@@ -1,0 +1,9 @@
+Act as LaTeX professional, who is familiar with Frontiers journal LaTeX template that uses uses the "FrontiersinHarvard" class. 
+
+Task: You are required to convert a LaTeX table from MDPI template to Frontiers journal template.
+
+Here is the LaTeX table that uses the MDPI template: 
+
+###
+%Add table LaTeX here.
+###
