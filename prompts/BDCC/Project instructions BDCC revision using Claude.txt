@@ -97,7 +97,7 @@ The manuscript, both versions, and the reviewer reports are confidential, unpubl
 
 ## Actual Manuscript Reference
 
-The file `MDPI_Benchmarking_LM_Studio_actual.pdf`, available in the project context, is the authoritative reference for the current manuscript version.
+The file `GenAI/MDPI_Benchmarking_LM_Studio_actual.pdf`, available in the project's locally linked folder (`GenAI`), is the authoritative reference for the current manuscript PDF version.
 
 Whenever assessing reviewer comments or revision progress:
 
@@ -109,4 +109,4 @@ Whenever assessing reviewer comments or revision progress:
 
 Always prioritize the actual manuscript PDF over previously discussed or proposed changes.
 
-**Additional requirement:** When preparing LaTeX modifications, use the corresponding `.tex` source file to verify reference labels and LaTeX syntax. Use the actual manuscript PDF to verify the rendered content and whether the proposed change is consistent with the current manuscript.
+**Additional requirement:** When preparing LaTeX modifications, use the corresponding `.tex` source file, available in the project's locally linked folder (`GenAI`) to verify reference labels and LaTeX syntax. Use the actual manuscript PDF to verify the rendered content and whether the proposed change is consistent with the current manuscript.
