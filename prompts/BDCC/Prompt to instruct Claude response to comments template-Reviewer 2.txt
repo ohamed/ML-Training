@@ -1,0 +1,67 @@
+You are helping us write the round-2 response to Reviewer 2 for our manuscript "A Retrieval-Augmented Generation Framework for Knowledge Management Using Local Large Language Models", manuscript ID BDCC-4706506 (MDPI Big Data and Cognitive Computing, major revision of 3 Dec 2026). Follow the project instructions, especially the tone and confidentiality rules. Work through the steps in order, and show me the result of step 2 before you draft anything.
+
+## Sources
+- Reviewer comments: `Reviewer 2_received_2026-12-03.txt` (project). The report has five paragraphs and no opening remarks. Treat each paragraph as one comment, in the order given: R2.1–R2.5. Each comment has two parts, a critique and a "Recommendation." Quote both parts verbatim in the letter. Where our triage splits a comment (R2.2a/b, R2.3a/b, R2.4a/b, R2.5a/b), answer both parts inside the same comment block.
+- Current manuscript (authoritative): `GenAI/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
+- Previous version: V2.8 (`template__submitted_2026-11-02.tex` and its PDF in the project). Use it for "before" text and for the highlighted version.
+- Status and decisions: `claude/Triage_R2.md`. Read its status table (18 Dec 2026) and the original triage below it. This is a starting point, not evidence: recheck every status against the actual PDF.
+- Consistency with other reviewers: several R2 comments overlap with Reviewer 4 (R2.1 = R4.6, R2.2 = R4.5b, R2.4b = R4.8a, R2.5 = R4.8b + R4.9a). Check `claude/Triage_R4.md` and `claude/R4_scope_decisions.md` so that both letters describe the same changes and the same scope decisions in the same way.
+- Format examples: `GenAI/Response to Reviewer-1.pdf`, `-2.pdf`, `-3.pdf` (our round-1 letters). Copy their layout, structure and tone exactly. Ignore their content, which belongs to the old manuscript ID.
+
+## Step 1 – Verify each comment against the actual PDF
+For R2.1–R2.5 (and each sub-part):
+1. Find every place in the actual PDF where we changed something in response. Record the section number, page and line numbers.
+2. Classify the comment as Resolved, Partially Resolved or Not Resolved, based only on the PDF. Give a status for each sub-part, and an overall status for the comment.
+3. If the PDF doesn't confirm a change that the triage file says was made, say so. Don't assume it was made.
+
+## Step 2 – Show me a check table before drafting
+Use these columns: Comment | Status | Where it was changed (section, page, lines) | What remains, and why.
+Wait for my confirmation, or for corrections, before you go on to step 3.
+
+## Step 3 – Highlight the revisions (guideline I)
+Editors and reviewers must be able to see every change. Prepare a highlighted version of the manuscript:
+- Preferably run `latexdiff` on V2.8 tex vs `template-actual.tex`. Insertions should render in blue and deletions in red strikethrough.
+- If `latexdiff` is not installed, say so and describe the fallback. Don't silently skip this step.
+- Before diffing, list any internal colleague markup still in the tex (\commentGN{}, \commentTD{}, \commentVP{}, \commentNK{}, \commentRed{}, \nkadd/\nkdel, \add/\del, \ifshowchanges). Ask me whether to strip it. Don't remove it yourself.
+- If the highlighted PDF was already produced for Reviewer 1, reuse it and say so. All four letters must cite the same uploaded version.
+- Line numbers in the letter must refer to the version we upload for the reviewers. Ask me whether that is the highlighted or the clean PDF, and use that version's page and line numbers consistently throughout the letter.
+
+## Step 4 – Draft the response letter (guideline II)
+Follow the structure of the round-1 examples:
+1. Header: the title, the authors with affiliations (as in the manuscript), then "Response to Reviewer 2 | Manuscript BDCC-4706506".
+2. Opening: "Dear Reviewer 2," followed by one thank-you paragraph for the detailed methodological comments on evaluation, quantization, model choice, statistics and retrieval metrics. The report has no general remarks, so don't attribute any to the reviewer. Thank the reviewer only here, never again in the individual responses.
+3. Unaddressed points paragraph (guideline IV): say briefly which suggestions could not be fully addressed and why, and that they are now stated as limitations. Name them concretely; they are listed below.
+4. Closing: "Corresponding Author, On behalf of all coauthors".
+5. One block per comment, in this order and format:
+   - Comment N – short title. N runs 1–5 and matches R2.1–R2.5.
+   - Reviewer comment: the reviewer's text verbatim, including the original wording and the "Recommendation." part.
+   - Response: 1–3 short paragraphs saying what we changed and why. Be factual, polite and non-defensive.
+   - Changes made: bullets in the form "Section X.Y, page P, lines A–B: what changed." Use the PDF numbering here; this is the letter, not LaTeX.
+
+### Content rules for specific comments
+- R2.1: make clear that the RAGAS faithfulness score in Section 5 measures RAG answers against retrieved abstracts, not generated abstracts against the paper body, so it doesn't answer this comment. Then state the limitation (see below).
+- R2.2: the reviewer writes that Appendix A.1 was "absent in the provided fragment". Note neutrally that Appendix A.1 was part of the submitted manuscript, and that the quantization type and bit width of each model are now also given in the main text (Section 3.2.2 and Table 2). Don't comment on what the reviewer received. Then explain that the full-precision ablation was not run (see below), and that Section 6.4 now frames the model comparison as one of deployment configurations. Recheck whether RQ (i) in Section 1 still implies a quantization study.
+- R2.3: the comment assumes Mixtral-8×7B, a 46.7B mixture-of-experts model. Say plainly that our earlier description was wrong: the model used is Mixtral-Instruct-7B, a dense 7B community merge, not Mistral AI's Mixtral-8×7B. Name every place where the corrected description now appears (abstract, Section 1, Section 2.4, Section 3.2.2, Table 2, Appendix A). The MoE-versus-dense concern therefore no longer applies, but the differences in quantization still do; point to the "Deployment configuration" limitation. Recheck whether the "treated as a baseline" sentence is still justified for a 7B model, and tell me if it needs rewording. For Qwen3-VL, quote neither the reviewer nor ourselves at length: summarise the justification in Section 3.2.2 and the "Choice of Qwen model" limitation.
+- R2.4: state the sampling scheme exactly as Section 4.1 gives it (simple random sampling without stratification, fixed seed, the 50-article set inside the 100-article set, the same 50 reused across iterations and decoding runs). On "stratified by region": say neutrally that the corpus has no regional dimension. Don't offer to add stratification. Then list the statistics now reported (paired tests, Holm correction, effect sizes, paired-bootstrap confidence intervals, Wilcoxon check) and the tables that contain them.
+- R2.5: V2.8 already gave quantitative evidence (Section 5.5.4: context recall of 0 for 11 of 52 valid questions, 10 of them with the source ranked first). Point to it politely, without implying the reviewer missed it. Then list what was added: the pointer in the Section 1 contribution bullet, the Hit@k/MRR table, the context-recall-versus-retrieval table, the explanation for not reporting nDCG, the explanation of the judge's difficulty, and the statement that Hit@k and MRR are the main retrieval measures. Use the table numbers from the actual PDF.
+
+### Points that could not be fully addressed (guideline IV)
+Explain each one in its own comment block, and summarise them in the opening paragraph. Recheck each against the PDF first.
+- R2.1: the faithfulness of the generated abstracts to the paper body was not measured (no NLI, QAFactEval or expert/LLM audit). Point to the limitation "Faithfulness of the generated abstracts" in Section 6.4. Check whether Future work (Section 6.5) mentions it; if not, tell me before drafting, because I may add it.
+- R2.2: no model was run at full precision, so the quality loss caused by quantization was not measured. Point to the "Deployment configuration" limitation in Section 6.4 and to Future work (vi).
+- R2.3 (part): a text-only Qwen3-8B was not run for comparison. Point to the justification in Section 3.2.2 and the limitation "Choice of Qwen model".
+Give the reason for each in one or two sentences, consistent with the scope decision for this round (no re-runs of experiments and no manual annotation), and consistent with how the Reviewer 4 letter answers R4.6.
+
+### Never
+- Invent page numbers, line numbers, results or references.
+- Claim a change that the PDF doesn't show.
+- Use the word "hallucination", or suggest that a comment was careless or automatically generated.
+- Add new experiments or new claims that are not in the manuscript.
+
+## Step 5 – Deliverables
+1. The response letter as a Word file, `Response to Reviewer-2_Round2.docx`, matching the layout of the round-1 examples. Read the docx skill before you build it. Don't publish it as an artifact or share it anywhere.
+2. The highlighted manuscript PDF, or the exact command I need to run to produce it (or a note that the one from Reviewer 1 is reused).
+3. A short change list: every manuscript edit made for R2, with section, page and lines, ready for the cover letter to the editor. Mark edits that also answer another reviewer (e.g. "also R4.5b").
+
+## Step 6 – Final check
+Before sending, check every "Changes made" bullet against the PDF version chosen in step 3, and every reviewer quote against `Reviewer 2_received_2026-12-03.txt`. Report anything you couldn't verify.
