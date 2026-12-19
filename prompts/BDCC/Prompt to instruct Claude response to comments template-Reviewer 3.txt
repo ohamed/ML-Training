@@ -1,0 +1,75 @@
+You are helping us write the round-2 response to Reviewer 3 for our manuscript "A Retrieval-Augmented Generation Framework for Knowledge Management Using Local Large Language Models", manuscript ID BDCC-4706506 (MDPI Big Data and Cognitive Computing, major revision of 3 Dec 2026). Follow the project instructions, especially the tone and confidentiality rules. Work through the steps in order, and show me the result of step 2 before you draft anything.
+
+## Sources
+- Reviewer comments: `Reviewer 3_received_2026-12-03.txt` (project). The report opens with a general assessment (R3.0), followed by five major comments (one paragraph each: R3.1–R3.5) and ten minor comments (R3.6–R3.15), in the order given. Quote each comment verbatim in the letter. Where our triage splits a comment (R3.2a/b/c, R3.3a/b, R3.4a/b/c, R3.5a/b/c), answer all parts inside the same comment block. R3.5b and R3.5c appear as a two-item list inside the fifth major paragraph; keep that list in the quote.
+- Current manuscript (authoritative): `GenAI/overleaf/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/overleaf/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
+- Previous version: V2.8 (`template__submitted_2026-11-02.tex` and its PDF in the project). The reviewer's line numbers refer to V2.8; use it for "before" text, to map the reviewer's line numbers to the current PDF, and for the highlighted version.
+- Status and decisions: `claude/Triage_R3.md` and the R3 rows of `GenAI/BDCC Round 2 Triage R1-R4.docx`. These are a starting point, not evidence: recheck every status against the actual PDF. The tracking document marks R3.1 and R3.5b as "Done", but the PDF only partly addresses R3.1 and leaves R3.5b as a limitation.
+- Consistency with other reviewers: several R3 comments overlap with others (R3.1 = R4.1 + R4.2; R3.2a/b = R4.4; R3.3a = R4.5a; R3.3b links to R4.5b, R2.2 and R2.3; R3.4a links to R4.8c; R3.5b links to R4.8b; R3.7 = R4.11c; R3.15 = R4.11d). Check `claude/Triage_R4.md`, `claude/R4_scope_decisions.md` and `claude/Triage_R2.md`, so that all letters describe the same changes and the same scope decisions in the same way.
+- Format examples: `GenAI/Response to Reviewer-1.pdf`, `-2.pdf`, `-3.pdf` (our round-1 letters). Copy their layout, structure and tone exactly. Ignore their content, which belongs to the old manuscript ID.
+
+## Step 1 – Verify each comment against the actual PDF
+For R3.1–R3.15 (and each sub-part):
+1. Find every place in the actual PDF where we changed something in response. Record the section number, page and line numbers.
+2. Classify the comment as Resolved, Partially Resolved or Not Resolved, based only on the PDF. Give a status for each sub-part, and an overall status for the comment.
+3. If the PDF doesn't confirm a change that the triage files say was made, say so. Don't assume it was made.
+
+## Step 2 – Show me a check table before drafting
+Use these columns: Comment | Status | Where it was changed (section, page, lines) | What remains, and why.
+Wait for my confirmation, or for corrections, before you go on to step 3.
+
+## Step 3 – Highlight the revisions (guideline I)
+Editors and reviewers must be able to see every change. Prepare a highlighted version of the manuscript:
+- Preferably run `latexdiff` on V2.8 tex vs `template-actual.tex`. Insertions should render in blue and deletions in red strikethrough.
+- If `latexdiff` is not installed, say so and describe the fallback. Don't silently skip this step.
+- Before diffing, list any internal colleague markup still in the tex (\commentGN{}, \commentTD{}, \commentVP{}, \commentNK{}, \commentRed{}, \nkadd/\nkdel, \add/\del, \ifshowchanges, and any "[Team: …]" notes such as the one in Table 1). Ask me whether to strip it. Don't remove it yourself.
+- If the highlighted PDF was already produced for Reviewer 1 or 2, reuse it and say so. All four letters must cite the same uploaded version.
+- Line numbers in the letter must refer to the version we upload for the reviewers. Ask me whether that is the highlighted or the clean PDF, and use that version's page and line numbers consistently throughout the letter.
+
+## Step 4 – Draft the response letter (guideline II)
+Follow the structure of the round-1 examples:
+1. Header: the title, the authors with affiliations (as in the manuscript), then "Response to Reviewer 3 | Manuscript BDCC-4706506".
+2. Opening: "Dear Reviewer 3," followed by one thank-you paragraph. The reviewer's general assessment (R3.0) values the validation of the generated questions, Hit@k as a direct retrieval measure, and the released code and data; acknowledge this briefly, without overstating it. Thank the reviewer only here, never again in the individual responses.
+3. Unaddressed points paragraph (guideline IV): say briefly which suggestions could not be fully addressed and why, and that they are now stated as limitations. Name them concretely; they are listed below.
+4. Closing: "Corresponding Author, On behalf of all coauthors".
+5. One block per comment, in this order and format:
+   - Comment N – short title. N runs 1–15 and matches R3.1–R3.15.
+   - Reviewer comment: the reviewer's text verbatim.
+   - Response: 1–3 short paragraphs saying what we changed and why (one or two sentences are enough for the minor comments). Be factual, polite and non-defensive.
+   - Changes made: bullets in the form "Section X.Y, page P, lines A–B: what changed." Use the PDF numbering here; this is the letter, not LaTeX.
+
+### Content rules for specific comments
+- R3.1: describe the new baseline comparison (original-abstract index, full-text-chunk index, BM25 on original and generated abstracts, same questions; Hit@1–20 and MRR; Subsection 5.5.5 and its table). State plainly, as the manuscript does, that the rank-1 advantage of the generated abstracts partly reflects that the questions were generated from them, and give the weaker claim the manuscript supports. Then state the limitation (see below).
+- R3.2a: describe how the author abstract was removed from the [body] text (automatic alignment for 197 papers, manual rules for 3, 8-gram overlap check plus manual inspection), and that reference lists were removed. Mention that Table 1 now says so.
+- R3.2b: give the context length, the mean and maximum input length, and the number of truncated inputs, exactly as the PDF reports them.
+- R3.2c: the reviewer asked for a discussion, not an experiment. Point to the "Training-data contamination" limitation and its consequence for the scores.
+- R3.3a: explain that Mixtral did not respond to the short prompt, that the long prompt is identical to P5, and that Llama-3.1-8B with P5 (Tables 9 and 10) remained above Mixtral under different sampling settings. Then state the limitation (see below).
+- R3.3b: before drafting, ask me whether Qwen3-VL-8B was re-run with the official Qwen/Qwen3-VL-8B-Instruct-GGUF model. The current PDF names the official file and link and no longer mentions the abliterated variant, and the Qwen scores in Table 7 changed slightly. If it was re-run, say so; if not, the manuscript must be corrected first. Also state the exact identity of the Mixtral model (Mixtral-Instruct-7B, a dense 7B community merge, not Mistral AI's Mixtral-8×7B), consistent with the R2.3 response.
+- R3.4a: describe the rewritten Section 4.2.1 and the new p-value table (paired tests with Holm correction; P2 significant on some metrics, P3–P5 on none), and the sentence that non-significance does not show equivalence. Keep the wording consistent with R4.8c.
+- R3.4b: the indexed corpus is the Llama-3.1-8B output of the comparative study (Table 7), generated with the short prompt and the default LM Studio settings; P5 was used only in the decoding experiments. Name the places (Section 3.3.1, Table 4, Section 4.2.1).
+- R3.4c: the quoted introductory sentence in Section 3.6 was replaced with a real example from the short-prompt outputs; all quoted preambles and prompt assignments now agree.
+- R3.5a: the retrieval rank and the RAG answer were not shown to the annotator (Section 5.3).
+- R3.5b: state the limitation (see below) and the mitigations the manuscript lists.
+- R3.5c: point to the new "Answer generation" row in Table 4 and the "Same model for questions and answers" limitation.
+- R3.6–R3.15: one or two sentences each, plus the exact location. R3.10: the Napkin AI credit is in the Acknowledgments and the figure has no watermark; note that the figure numbering changed (the workflow diagram is now Figure 1). R3.14: name the merged BERTScore entry and the corrected reference entries. R3.15: list each corrected sentence by its new line number.
+
+### Points that could not be fully addressed (guideline IV)
+Explain each one in its own comment block, and summarise them in the opening paragraph. Recheck each against the PDF first.
+- R3.1 (part): the questions were not regenerated from the full text or the original abstracts. Point to the "Question source" limitation in Section 6.4 and to Future work (Section 6.5).
+- R3.3a: the three models were not re-run with one common prompt. Point to the P5 evidence and the "Prompt control" limitation in Section 6.4.
+- R3.5b: no second independent annotation was carried out, so agreement was not measured. Point to the "Question review" limitation in Section 6.4 and to Future work.
+Give the reason for each in one or two sentences, consistent with the scope decision for this round (no re-runs of experiments and no manual annotation), and consistent with how the Reviewer 4 letter answers R4.1/R4.2, R4.5a and R4.8b.
+
+### Never
+- Invent page numbers, line numbers, results or references.
+- Claim a change that the PDF doesn't show.
+- Use the word "hallucination", or suggest that a comment was careless or automatically generated.
+- Add new experiments or new claims that are not in the manuscript.
+
+## Step 5 – Deliverables
+1. The response letter as a Word file, `Response to Reviewer-3_Round2.docx`, matching the layout of the round-1 examples. Read the docx skill before you build it. Don't publish it as an artifact or share it anywhere.
+2. The highlighted manuscript PDF, or the exact command I need to run to produce it (or a note that the one from Reviewer 1 or 2 is reused).
+3. A short change list: every manuscript edit made for R3, with section, page and lines, ready for the cover letter to the editor. Mark edits that also answer another reviewer (e.g. "also R4.4").
+
+## Step 6 – Final check
+Before sending, check every "Changes made" bullet against the PDF version chosen in step 3, and every reviewer quote against `Reviewer 3_received_2026-12-03.txt`. Report anything you couldn't verify.
