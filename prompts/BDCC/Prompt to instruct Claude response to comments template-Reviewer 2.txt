@@ -2,7 +2,7 @@ You are helping us write the round-2 response to Reviewer 2 for our manuscript "
 
 ## Sources
 - Reviewer comments: `Reviewer 2_received_2026-12-03.txt` (project). The report has five paragraphs and no opening remarks. Treat each paragraph as one comment, in the order given: R2.1–R2.5. Each comment has two parts, a critique and a "Recommendation." Quote both parts verbatim in the letter. Where our triage splits a comment (R2.2a/b, R2.3a/b, R2.4a/b, R2.5a/b), answer both parts inside the same comment block.
-- Current manuscript (authoritative): `GenAI/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
+- Current manuscript (authoritative): `GenAI/overleaf/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/overleaf/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
 - Previous version: V2.8 (`template__submitted_2026-11-02.tex` and its PDF in the project). Use it for "before" text and for the highlighted version.
 - Status and decisions: `claude/Triage_R2.md`. Read its status table (18 Dec 2026) and the original triage below it. This is a starting point, not evidence: recheck every status against the actual PDF.
 - Consistency with other reviewers: several R2 comments overlap with Reviewer 4 (R2.1 = R4.6, R2.2 = R4.5b, R2.4b = R4.8a, R2.5 = R4.8b + R4.9a). Check `claude/Triage_R4.md` and `claude/R4_scope_decisions.md` so that both letters describe the same changes and the same scope decisions in the same way.

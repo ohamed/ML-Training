@@ -2,7 +2,7 @@ You are helping us write the round-2 response to Reviewer 1 for our manuscript "
 
 ## Sources
 - Reviewer comments: `Reviewer 1_received_2026-12-03.txt` (project). Treat every non-empty line after each opening sentence as one comment, in the order given: R1.1–R1.3 for the abstract, R1.4–R1.12 for the introduction, methods and presentation. The two opening sentences ("generally well-written…") are R1.0: thank the reviewer for them, but don't answer them as comments.
-- Current manuscript (authoritative): `GenAI/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
+- Current manuscript (authoritative): `GenAI/overleaf/MDPI_Benchmarking_LM_Studio_actual.pdf` and `GenAI/overleaf/template-actual.tex`. Re-stage both before you start. Never rely on an earlier copy.
 - Previous version: V2.8 (`template__submitted_2026-11-02.tex` and its PDF in the project). Use it for "before" text and for the highlighted version.
 - Status and decisions: `claude/Triage_R1.md`. Read its status table (18 Dec 2026) and the "Notes for the reply". This is a starting point, not evidence: recheck every status against the actual PDF.
 - Format examples: `GenAI/Response to Reviewer-1.pdf`, `-2.pdf`, `-3.pdf` (our round-1 letters). Copy their layout, structure and tone exactly. Ignore their content, which belongs to the old manuscript ID.
